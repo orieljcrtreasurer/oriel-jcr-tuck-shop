@@ -33,7 +33,7 @@
     "name": "Kettle Salt & Vinegar Crisps (40g)",
     "price": 1,
     "image": "images/kettle-salt-and-vinegar.jpeg",
-    "available": true
+    "available": false
   },
   {
     "name": "Doritos Cool Original (70g)",
